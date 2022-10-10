@@ -2,4 +2,4 @@
 
 #### LoginDB
 * [Html,Css Login](https://github.com/LucasLupin/MyLogin)
-* [Login Database](https://github.com/LucasLupin/SQLPage)
+* [Login Database](https://github.com/LucasLupin/LoginPage)
